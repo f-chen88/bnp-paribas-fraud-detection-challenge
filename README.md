@@ -15,6 +15,7 @@ Our team achieved **1st place** on both the **public and private leaderboards** 
 3. [Dataset](#dataset)
 4. [Objective](#objective)
 5. [Approach](#approach)
+   - [How to Run](#how-to-run)
 6. [Evaluation Metrics](#evaluation-metrics)
 7. [Results](#results)
 8. [Team](#team)
@@ -85,6 +86,17 @@ Several classification models were evaluated, including:
 The **Gradient Boosting Classifier** performed the best after hyperparameter tuning.
 
 ---
+
+## How to Run
+
+```bash
+git clone https://github.com/f-chen88/bnp-paribas-fraud-detection-challenge.git
+cd bnp-paribas-fraud-detection-challenge
+pip install -r requirements.txt
+jupyter notebook fraud_detection.ipynb
+```
+
+The notebook reads the training and test files directly from `data.zip`, so there is nothing to unzip. Running all cells writes the test-set predictions to `predictions.csv`. Preprocessing one-hot encodes thousands of product, brand and model categories, so the full dataset needs more than 8 GB of RAM. The model comparison and the random-forest search are kept as commented-out cells, because they are slow.
 
 ## Evaluation Metrics
 
